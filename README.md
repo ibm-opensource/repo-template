@@ -7,12 +7,12 @@
 <!-- Not always needed, but a scope helps the user understand in a short sentance like below, why this repo exists -->
 ## Scope
 
-The purpose of this project is to provide a template for new open source repositories.
+The purpose of this project is to provide a template for new open source repositories in the IBM-opensource org. These repositories have limited support.
 
 > [!IMPORTANT]
 > **Private vulnerability reporting is off by default and needs to be manually enabled in [Advanced Security Settings](settings/security_analysis).**
 
-<!-- A more detailed Usage or detailed explaination of the repository here -->
+<!-- A more detailed Usage or detailed explanation of the repository here -->
 ## Usage
 
 This repository contains some example best practices for open source repositories:
