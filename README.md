@@ -9,6 +9,9 @@
 
 The purpose of this project is to provide a template for new open source repositories.
 
+> [!IMPORTANT]
+> **Private vulnerability reporting is off by default and needs to be manually enabled in [Advanced Security Settings](settings/security_analysis).**
+
 <!-- A more detailed Usage or detailed explaination of the repository here -->
 ## Usage
 
